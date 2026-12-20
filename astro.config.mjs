@@ -1,11 +1,9 @@
 // @ts-check
 import { defineConfig } from 'astro/config';
 
-// SITE is the public URL; BASE_PATH is only needed while the site is served
-// from username.github.io/catiecreglow. Once a custom domain is pointed at
-// GitHub Pages, drop BASE_PATH from the deploy workflow.
+// Served at the custom domain (public/CNAME), so the base path is the root.
 export default defineConfig({
-  site: process.env.SITE ?? 'https://diaryofthevelvetfox.com',
+  site: process.env.SITE ?? 'https://catiecreglow.com',
   base: process.env.BASE_PATH ?? '/',
   trailingSlash: 'ignore',
 });

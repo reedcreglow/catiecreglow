@@ -30,7 +30,7 @@ Signups go to [Kit](https://kit.com). The form stays disabled until `site.newsle
 
 `.github/workflows/deploy.yml` builds and publishes to GitHub Pages on every push to `main`. In the repo, set **Settings → Pages → Source** to **GitHub Actions**.
 
-While it lives at `<user>.github.io/catiecreglow`, the workflow sets `BASE_PATH=/catiecreglow`. When a custom domain is pointed at Pages, remove `BASE_PATH` and set `SITE` to the domain.
+The site is served at https://catiecreglow.com. `public/CNAME` holds the domain, and `astro.config.mjs` sets `site` to it.
 
 ## Blog later
 
