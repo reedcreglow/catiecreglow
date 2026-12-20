@@ -6,7 +6,7 @@ const { book } = Astro.props;
 ---
 <div class="book">
   {book.cover
-    ? <Image src={book.cover} alt={`Cover of ${book.title}`} width={340} class="cover double-rule" />
+    ? <div class="cover-frame double-rule"><Image src={book.cover} alt={`Cover of ${book.title}`} widths={[200, 340, 520]} sizes="170px" class="cover-img" /></div>
     : <div class="cover cover-empty double-rule" role="img" aria-label={`Cover of ${book.title}`}>Book cover</div>}
   <div class="ink-b details">
     <h3 class="ink display">{book.title}</h3>
@@ -19,6 +19,8 @@ const { book } = Astro.props;
 
 <style>
   .book { display: flex; flex-wrap: wrap; gap: 1.6rem; align-items: flex-start; }
+  .cover-frame { width: 170px; flex: none; margin: 0 auto; padding: 9px; outline-offset: -5px; background: rgba(255, 255, 255, 0.12); }
+  .cover-img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; }
   .cover { width: 170px; height: auto; aspect-ratio: 2 / 3; flex: none; margin: 0 auto; object-fit: cover; }
   .cover-empty {
     background: rgba(38, 38, 37, 0.04);

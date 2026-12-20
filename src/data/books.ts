@@ -1,4 +1,5 @@
 import type { ImageMetadata } from 'astro';
+import christmasCover from '../assets/my-christmas-up-in-flames.jpg';
 
 export interface Book {
   title: string;
@@ -19,6 +20,7 @@ export const nowReading: Book = {
   tropes: ['Brother’s best friend', 'Forced proximity', 'Small-town Christmas'],
   buyLabel: 'Read it on Kindle',
   buyUrl: 'https://www.amazon.com/dp/B0DPJMVGSV',
+  cover: christmasCover,
 };
 
 export const series = {

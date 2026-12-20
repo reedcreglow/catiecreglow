@@ -13,9 +13,9 @@ export const site = {
     name: 'Letters from the Velvet Fox',
     pitch: 'Get the first chapter before anyone else, and be the first to see the covers.',
     button: 'Get early access',
-    // Paste the form action URL from the newsletter provider (MailerLite, Kit, etc.).
-    // Leave empty until the provider is set up; the form then shows a "coming soon" note.
-    action: '',
-    emailField: 'email',
+    // Kit form ID: in Kit, open the form > Publish > HTML, and copy the number in
+    // action="https://app.kit.com/forms/<ID>/subscriptions". Until it's set,
+    // the form is disabled and shows a "sign-ups open soon" note.
+    kitFormId: '',
   },
 };

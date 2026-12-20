@@ -1,14 +1,15 @@
 ---
 import { site } from '../data/site';
-const { name, pitch, button, action, emailField } = site.newsletter;
-const ready = action.length > 0;
+const { name, pitch, button, kitFormId } = site.newsletter;
+const ready = kitFormId.length > 0;
+const action = `https://app.kit.com/forms/${kitFormId}/subscriptions`;
 ---
 <div id="letters" class="letters double-rule">
   <p class="ink-s letters-name">{name}</p>
   <p class="ink-b letters-pitch">{pitch}</p>
   <form method="post" action={ready ? action : undefined}>
     <label for="email" class="visually-hidden">Email address</label>
-    <input id="email" name={emailField} type="email" autocomplete="email" required placeholder="your email address" disabled={!ready} />
+    <input id="email" name="email_address" type="email" autocomplete="email" required placeholder="your email address" disabled={!ready} />
     <button type="submit" class="button button-solid" disabled={!ready}>{button}</button>
   </form>
   {!ready && <p class="letters-soon">Sign-ups open soon.</p>}

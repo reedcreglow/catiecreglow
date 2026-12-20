@@ -24,7 +24,7 @@ To add a real cover, drop the image in `src/assets/`, import it in `src/data/boo
 
 ## Newsletter
 
-The signup form stays disabled until `site.newsletter.action` in `src/data/site.ts` holds the form action URL from the newsletter provider.
+Signups go to [Kit](https://kit.com). The form stays disabled until `site.newsletter.kitFormId` in `src/data/site.ts` holds the Kit form ID (Kit > the form > Publish > HTML, the number in `action=".../forms/<ID>/subscriptions"`). Subscribers land on Kit's thank-you page after signing up; set its redirect in the form's settings.
 
 ## Deploy
 
