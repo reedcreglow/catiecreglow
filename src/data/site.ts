@@ -11,7 +11,7 @@ export const site = {
   ],
   newsletter: {
     name: 'Letters from the Velvet Fox',
-    pitch: 'Get the first chapter before anyone else, and be the first to see the covers.',
+    pitch: 'Get the first two chapters before anyone else, and be the first to see the covers.',
     button: 'Get early access',
     // Kit form ID: in Kit, open the form > Publish > HTML, and copy the number in
     // action="https://app.kit.com/forms/<ID>/subscriptions". Until it's set,

@@ -16,7 +16,7 @@ export const nowReading: Book = {
   title: 'My Christmas Up in Flames',
   meta: 'Steamy Christmas rom-com · Kindle ebook · Heat\u00a03\u00a0of\u00a05',
   blurb:
-    'Georgia has spent years perfecting the girl she thinks men want. Then her brother’s best friend, a firefighter with no time for love, offers to help run her family’s bookstore for Christmas.',
+    'She’s spent years being the perfect girl. He has no time for love. One bookstore, one holiday rush, and a five-alarm blaze neither saw coming.',
   tropes: ['Brother’s best friend', 'Forced proximity', 'Small-town Christmas'],
   buyLabel: 'Read it on Kindle',
   buyUrl: 'https://www.amazon.com/dp/B0DPJMVGSV',
