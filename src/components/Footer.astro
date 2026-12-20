@@ -1,0 +1,20 @@
+---
+import { site } from '../data/site';
+---
+<div class="ink-s ornament end" aria-hidden="true">⁂&#xFE0E;</div>
+<footer>
+  <p class="links">
+    {site.socials.map((s) => <a href={s.href}>{s.label}</a>)}
+    <a href={`mailto:${site.email}`}>{site.email}</a>
+  </p>
+  <p class="letters-link"><a href="#letters">{site.newsletter.name}</a></p>
+  <p class="folio">— 1 —</p>
+</footer>
+
+<style>
+  .end { margin: 4rem 0 2rem; }
+  footer { text-align: center; font-size: 15px; color: var(--ink-2); }
+  .links { margin: 0 0 0.6rem; display: flex; gap: 1.4rem; justify-content: center; flex-wrap: wrap; }
+  .letters-link { margin: 1.2rem 0 0; }
+  .folio { margin: 2.5rem 0 0; color: var(--ink-3); }
+</style>

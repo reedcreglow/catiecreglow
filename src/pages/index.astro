@@ -1,0 +1,88 @@
+---
+import Base from '../layouts/Base.astro';
+import Masthead from '../components/Masthead.astro';
+import FoxMark from '../components/FoxMark.astro';
+import SealedCover from '../components/SealedCover.astro';
+import Signup from '../components/Signup.astro';
+import BookFeature from '../components/BookFeature.astro';
+import Footer from '../components/Footer.astro';
+import { site } from '../data/site';
+import { nowReading, series } from '../data/books';
+---
+<Base>
+  <div class="page">
+    <Masthead />
+
+    <header class="title-page">
+      <FoxMark class="ink-s mark" />
+      <p class="genre">{site.genre}</p>
+      <h1 class="ink display">{site.author}</h1>
+      <p class="ink-b tagline">{site.tagline}</p>
+    </header>
+
+    <div class="ink-s ornament opener" aria-hidden="true">❦&#xFE0E;</div>
+
+    <main>
+      <section id="series" aria-labelledby="series-title">
+        <span class="kicker">Chapter I · {series.name}</span>
+        <h2 id="series-title" class="ink display">{series.heading[0]}<br />{series.heading[1]}</h2>
+        <p class="ink-b lede">{series.hook} {series.note}</p>
+        <div class="shelf">
+          {series.books.map((b) => <SealedCover seriesName={series.shortName} number={b.number} tilt={b.tilt} />)}
+        </div>
+        <Signup />
+      </section>
+
+      <section id="books" class="chapter" aria-labelledby="books-title">
+        <span class="kicker">Chapter II</span>
+        <h2 id="books-title" class="ink display now-title">Now Reading</h2>
+        <p class="ink-b now-sub">Free to read in Kindle Unlimited</p>
+        <BookFeature book={nowReading} />
+      </section>
+
+      <section id="about" class="chapter" aria-labelledby="about-title">
+        <span class="kicker">Chapter III</span>
+        <h2 id="about-title" class="ink display about-title">About the Author</h2>
+        <p class="ink-b bio">
+          <span class="ink drop-cap" aria-hidden="true">C</span><span class="small-caps"><span class="visually-hidden">C</span>atie Creglow</span>{' '}left a nine-to-five to write the love stories she wanted to read. [Two or three more sentences: where she lives, what she writes, what she loves.]
+        </p>
+      </section>
+    </main>
+
+    <Footer />
+  </div>
+</Base>
+
+<style>
+  .title-page { text-align: center; padding: 5rem 0 3rem; }
+  .mark { display: block; margin: 0 auto 1.4rem; color: var(--accent); }
+  .genre { margin: 0 0 1.4rem; font-size: 14px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--ink-2); }
+  h1 { font-size: clamp(52px, 14vw, 80px); line-height: 1; letter-spacing: 0.01em; }
+  .tagline { margin: 1.2rem 0 0; font-style: italic; color: var(--ink-2); }
+  .opener { margin: 1.5rem 0 2.6rem; }
+
+  #series h2 { margin-bottom: 0.6rem; }
+  .lede { margin: 0 0 2rem; text-align: center; }
+  .shelf { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.8rem; }
+
+  .chapter { margin-top: 5rem; }
+  .now-title { margin-bottom: 0.3rem; }
+  .now-sub { margin: 0 0 2.2rem; text-align: center; font-style: italic; color: var(--ink-2); }
+  .about-title { margin-bottom: 2rem; }
+
+  .bio { margin: 0; text-align: justify; hyphens: auto; }
+  .drop-cap {
+    float: left;
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 86px;
+    line-height: 0.82;
+    padding: 0.06em 0.08em 0 0;
+    color: var(--accent);
+  }
+  .small-caps { font-variant: small-caps; letter-spacing: 0.06em; }
+
+  @media (max-width: 30rem) {
+    .shelf { gap: 0.5rem; }
+  }
+</style>

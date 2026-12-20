@@ -1,0 +1,37 @@
+---
+import { site } from '../data/site';
+const { name, pitch, button, action, emailField } = site.newsletter;
+const ready = action.length > 0;
+---
+<div id="letters" class="letters double-rule">
+  <p class="ink-s letters-name">{name}</p>
+  <p class="ink-b letters-pitch">{pitch}</p>
+  <form method="post" action={ready ? action : undefined}>
+    <label for="email" class="visually-hidden">Email address</label>
+    <input id="email" name={emailField} type="email" autocomplete="email" required placeholder="your email address" disabled={!ready} />
+    <button type="submit" class="button button-solid" disabled={!ready}>{button}</button>
+  </form>
+  {!ready && <p class="letters-soon">Sign-ups open soon.</p>}
+</div>
+
+<style>
+  .letters { margin-top: 2.6rem; padding: 2rem 1.6rem 1.8rem; }
+  .letters-name { margin: 0 0 0.4rem; text-align: center; font-size: 13px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--accent); }
+  .letters-pitch { margin: 0; text-align: center; font-style: italic; }
+  form { display: flex; flex-wrap: wrap; gap: 0.8rem; align-items: flex-end; margin-top: 1.4rem; }
+  input {
+    flex: 1 1 200px;
+    min-width: 0;
+    font: inherit;
+    font-style: italic;
+    color: var(--ink);
+    background: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--ink);
+    padding: 0.3rem 0.1rem;
+  }
+  input::placeholder { color: var(--ink-3); }
+  input:focus { outline: none; border-bottom-color: var(--accent); }
+  button:disabled, input:disabled { cursor: not-allowed; }
+  .letters-soon { margin: 0.8rem 0 0; text-align: center; font-size: 15px; color: var(--ink-3); }
+</style>
