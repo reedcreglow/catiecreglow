@@ -26,8 +26,8 @@ export const nowReading: Book = {
 export const series = {
   name: 'The Westridge College Series',
   shortName: 'Westridge',
-  heading: ['Four books. One season.', 'Coming 2027.'],
-  hook: '[One-line hook for the series: the team, the campus, the kind of love story.]',
+  heading: ['Four books. One team.', 'Coming 2027.'],
+  hook: 'Every groupie on campus wants a Wolf. Four of them are about to find out what it means to be caught.',
   note: 'All four arrive together, so you can read straight through.',
   // Wax-seal tilt per book, so the four don't look stamped by a machine.
   books: [

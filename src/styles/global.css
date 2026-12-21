@@ -35,6 +35,11 @@ body {
   line-height: 1.6;
   font-feature-settings: 'onum' 1, 'kern' 1;
   overflow-x: hidden;
+  /* Paper texture: tiled images the browser rasterizes once, instead of
+     live SVG filters over the whole page, which repaint while scrolling. */
+  background-image: url('../assets/textures/grain.svg'), url('../assets/textures/mottle.svg');
+  background-repeat: repeat;
+  background-blend-mode: multiply;
 }
 
 a { color: var(--ink); }
@@ -46,11 +51,8 @@ a:focus-visible, button:focus-visible { outline: 1px solid var(--accent); outlin
 .ink-s { filter: url(#ink-soft); }
 .ink-b { filter: url(#ink-body); }
 
-/* Paper */
+/* SVG filter defs */
 .filters { position: absolute; }
-.paper { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: -1; mix-blend-mode: multiply; }
-.paper-grain { opacity: 0.10; }
-.paper-mottle { opacity: 0.03; }
 
 /* Layout */
 .page { max-width: 36rem; margin: 0 auto; padding: 0 20px 5rem; }
