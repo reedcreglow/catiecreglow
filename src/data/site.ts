@@ -16,6 +16,6 @@ export const site = {
     // Kit form ID: in Kit, open the form > Publish > HTML, and copy the number in
     // action="https://app.kit.com/forms/<ID>/subscriptions". Until it's set,
     // the form is disabled and shows a "sign-ups open soon" note.
-    kitFormId: '',
+    kitFormId: '10361973',
   },
 };
