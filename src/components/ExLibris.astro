@@ -1,0 +1,30 @@
+---
+// The closing bookplate: the engraved fox in a square ex libris frame.
+// The art is used as a mask, so it takes the text color (rust by default).
+import fox from '../assets/fox-engraving.webp';
+interface Props { class?: string }
+const { class: className } = Astro.props;
+---
+<figure class:list={['ex-libris', className]} role="img" aria-label="Ex libris, The Velvet Fox: an engraved fox sitting in tall grass">
+  <p class="ink-s" aria-hidden="true">Ex Libris</p>
+  <div class="frame ink-s">
+    <div class="inner">
+      <div class="art" style={`--fox: url(${fox.src})`}></div>
+    </div>
+  </div>
+  <p class="ink-s" aria-hidden="true">The Velvet Fox</p>
+</figure>
+
+<style>
+  .ex-libris { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; color: var(--accent); }
+  p { margin: 0; font-family: var(--display); font-weight: 600; font-size: 15px; letter-spacing: 0.28em; text-transform: uppercase; padding-left: 0.28em; }
+  .frame { width: 200px; box-sizing: border-box; border: 3.5px solid currentColor; padding: 4px; }
+  .inner { border: 0.75px solid currentColor; padding: 7px; }
+  .art {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    background-color: currentColor;
+    -webkit-mask: var(--fox) center / contain no-repeat;
+    mask: var(--fox) center / contain no-repeat;
+  }
+</style>
