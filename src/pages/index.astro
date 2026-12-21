@@ -1,7 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 import Masthead from '../components/Masthead.astro';
-import FoxMark from '../components/FoxMark.astro';
 import SealedCover from '../components/SealedCover.astro';
 import Signup from '../components/Signup.astro';
 import BookFeature from '../components/BookFeature.astro';
@@ -14,7 +13,6 @@ import { nowReading, series } from '../data/books';
     <Masthead />
 
     <header class="title-page">
-      <FoxMark class="ink-s mark" />
       <h1 class="ink display">{site.author}</h1>
       <p class="ink-b tagline">{site.tagline}</p>
     </header>
@@ -57,7 +55,6 @@ import { nowReading, series } from '../data/books';
 
 <style>
   .title-page { text-align: center; padding: 5rem 0 3rem; }
-  .mark { display: block; margin: 0 auto 1.8rem; color: var(--accent); }
   h1 { font-size: clamp(52px, 14vw, 80px); line-height: 1; letter-spacing: 0.01em; }
   .tagline { margin: 1.2rem 0 0; font-style: italic; color: var(--ink-2); }
   .opener { margin: 1.5rem 0 2.6rem; }

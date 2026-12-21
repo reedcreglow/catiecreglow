@@ -1,5 +1,4 @@
 ---
-import { site } from '../data/site';
 const links = [
   { href: '#series', label: 'Westridge' },
   { href: '#books', label: 'Books' },
@@ -8,7 +7,6 @@ const links = [
 ];
 ---
 <div class="masthead">
-  <span>{site.author}</span>
   <nav aria-label="Sections">
     {links.map((l) => <a href={l.href}>{l.label}</a>)}
   </nav>
@@ -18,7 +16,7 @@ const links = [
   .masthead {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
+    justify-content: center;
     align-items: baseline;
     gap: 0.6rem 1.2rem;
     padding: 1.6rem 0 0.6rem;
@@ -28,7 +26,7 @@ const links = [
     text-transform: uppercase;
     color: var(--ink-2);
   }
-  nav { display: flex; flex-wrap: wrap; gap: 1.2rem; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem 1.6rem; }
   a { color: inherit; text-decoration: none; }
   a:hover { color: var(--accent); }
 </style>

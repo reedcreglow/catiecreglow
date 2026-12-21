@@ -1,7 +1,8 @@
 ---
 import { site } from '../data/site';
+import FoxMark from './FoxMark.astro';
 ---
-<div class="ink-s ornament end" aria-hidden="true">⁂&#xFE0E;</div>
+<div class="end"><FoxMark class="ink-s" /></div>
 <footer>
   <p class="links">
     {site.socials.map((s) => <a href={s.href}>{s.label}</a>)}
@@ -12,7 +13,7 @@ import { site } from '../data/site';
 </footer>
 
 <style>
-  .end { margin: 4rem 0 2rem; }
+  .end { display: flex; justify-content: center; margin: 4rem 0 2rem; color: var(--accent); }
   footer { text-align: center; font-size: 15px; color: var(--ink-2); }
   .links { margin: 0 0 0.6rem; display: flex; gap: 1.4rem; justify-content: center; flex-wrap: wrap; }
   .letters-link { margin: 1.2rem 0 0; }
