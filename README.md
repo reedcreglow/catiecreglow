@@ -14,7 +14,7 @@ npm run build    # static output in dist/
 
 | What | File |
 | --- | --- |
-| Name, tagline, socials, newsletter form | `src/data/site.ts` |
+| Name, tagline, socials, newsletter form, Google Analytics ID | `src/data/site.ts` |
 | Christmas book and Westridge series copy | `src/data/books.ts` |
 | Colors, fonts, shared styles | `src/styles/global.css` |
 | Ink and paper-grain SVG filters | `src/components/InkFilters.astro` |

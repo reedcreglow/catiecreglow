@@ -18,4 +18,7 @@ export const site = {
     // the form is disabled and shows a "sign-ups open soon" note.
     kitFormId: '10361973',
   },
+  // Google Analytics 4 measurement ID (Analytics > Admin > Data streams > the
+  // web stream). Leave it empty and no tracking code loads.
+  gaMeasurementId: 'G-D3FCRMMSX3',
 };
