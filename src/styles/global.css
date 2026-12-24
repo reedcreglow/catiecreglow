@@ -50,6 +50,10 @@ a:focus-visible, button:focus-visible { outline: 1px solid var(--accent); outlin
 .ink { filter: url(#ink-feather); }
 .ink-s { filter: url(#ink-soft); }
 .ink-b { filter: url(#ink-body); }
+/* Give each inked element its own layer, so the browser runs the filter once
+   and then just moves the result while scrolling. Without this, fast scrolls
+   re-run the filters tile by tile and the text flickers in. */
+.ink, .ink-s, .ink-b { will-change: transform; transform: translateZ(0); }
 
 /* SVG filter defs */
 .filters { position: absolute; }

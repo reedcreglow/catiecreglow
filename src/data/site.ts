@@ -8,6 +8,7 @@ export const site = {
   socials: [
     { label: 'TikTok', href: 'https://www.tiktok.com/@thevelvetfoxdiary' },
     { label: 'Instagram', href: 'https://www.instagram.com/diaryofthevelvetfox/' },
+    { label: 'Goodreads', href: 'https://www.goodreads.com/author/show/53456931.Catie_Creglow' },
   ],
   newsletter: {
     name: 'Letters from the Velvet Fox',
