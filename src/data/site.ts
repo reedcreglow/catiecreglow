@@ -3,7 +3,7 @@ export const site = {
   genre: 'Romance',
   tagline: 'Love stories with heat, heart and a happy ending',
   description:
-    'Catie Creglow writes steamy, swoony romance. Read My Christmas Up in Flames and get the first look at the Westridge College Series, coming 2027.',
+    'Catie Creglow writes steamy, swoony romance. Read My Christmas Up in Flames and read the first two chapters of the Westridge College Series, coming 2027.',
   email: 'hello@diaryofthevelvetfox.com',
   socials: [
     { label: 'TikTok', href: 'https://www.tiktok.com/@thevelvetfoxdiary' },
@@ -12,8 +12,8 @@ export const site = {
   ],
   newsletter: {
     name: 'Letters from the Velvet Fox',
-    pitch: 'Get the first two chapters before anyone else, and be the first to see the covers.',
-    button: 'Get early access',
+    pitch: 'Start reading now. Sign up and get the first two chapters of Book One sent straight to your inbox, then be the first to see the covers.',
+    button: 'Send me the chapters',
     // Kit form ID: in Kit, open the form > Publish > HTML, and copy the number in
     // action="https://app.kit.com/forms/<ID>/subscriptions". Until it's set,
     // the form is disabled and shows a "sign-ups open soon" note.
