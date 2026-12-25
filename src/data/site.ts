@@ -1,12 +1,12 @@
 export const site = {
   author: 'Catie Creglow',
-  genre: 'Romance',
+  genre: 'Author',
   tagline: 'Love stories with heat, heart and a happy ending',
   description:
     'Catie Creglow writes steamy, swoony romance. Read My Christmas Up in Flames and read the first two chapters of the Westridge College Series, coming 2027.',
   email: 'hello@diaryofthevelvetfox.com',
   socials: [
-    { label: 'TikTok', href: 'https://www.tiktok.com/@thevelvetfoxdiary' },
+    { label: 'TikTok', href: 'https://www.tiktok.com/@authorcatiecreglow' },
     { label: 'Instagram', href: 'https://www.instagram.com/diaryofthevelvetfox/' },
     { label: 'Goodreads', href: 'https://www.goodreads.com/author/show/53456931.Catie_Creglow' },
   ],
